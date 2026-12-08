@@ -10,6 +10,7 @@ import flowConfig from '../papers/stochastic-flow-diagrams/vite.config.js';
 import sabrConfig from '../papers/sabr-smile-risk/vite.config.js';
 import hjmConfig from '../papers/hjm/vite.config.js';
 import blackScholesConfig from '../papers/black-scholes/vite.config.js';
+import hullWhiteConfig from '../papers/hull-white-2000-cds/vite.config.js';
 import { getPaper } from '../shared/catalog.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -22,6 +23,7 @@ const sites = [
   { slug: 'stochastic-flow-diagrams', name: 'flow-observatory', source: 'ssrn-2379314.pdf', hash: '9d140b75c013124d8267d821412cd6ea7dc1a282d06d16e849f45ed452331e54', devPort: 5175, previewPort: 4175, config: flowConfig, publicCopy: true },
   { slug: 'sabr-smile-risk', name: 'sabr-smile-risk-observatory', source: 'Managing_Smile_Risk.pdf', hash: '6b177fe35f1f5f403ea2ce49e476bd00c08253d1c01d5659664032353e3e686e', devPort: 5176, previewPort: 4176, config: sabrConfig, publicCopy: true },
   { slug: 'hjm', name: 'hjm-term-structure-observatory', source: 'Bond Pricing and the Term Structure of Interest Rates A New Methodology for Contingent Claims Valuation1992.pdf', hash: '164ba6d32b06f482b41bbe5829ca18344175bd004e9c8ad426ece659ab75b7ab', devPort: 5177, previewPort: 4177, config: hjmConfig, publicCopy: false },
+  { slug: 'hull-white-2000-cds', name: 'hull-white-2000-cds-observatory', source: 'FIN-00-021.pdf', hash: '901536438eee69aaa9fe20153447b71274429fd8b612d53bf17ea3e5b16610ed', devPort: 5179, previewPort: 4179, config: hullWhiteConfig, publicCopy: false },
 ];
 const digest = relative => createHash('sha256').update(readFileSync(path.join(root, relative))).digest('hex');
 const actualPaperDirectories = () => readdirSync(path.join(root, 'papers'), { withFileTypes: true }).filter(entry => entry.isDirectory()).map(entry => entry.name);

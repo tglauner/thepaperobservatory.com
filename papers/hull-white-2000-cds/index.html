@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f6f3e9" />
+  <meta name="description" content="Explore Hull and White (2000): value a credit default swap as two legs in balance, back default probabilities out of bond prices, and see why the spread barely moves when the recovery assumption changes." />
+  <link rel="icon" href="/hull-white-2000-cds/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href="https://thepaperobservatory.com/hull-white-2000-cds/" />
+  <title>The CDS Observatory — Two Legs. One Spread.</title>
+  <script src="https://tglauner.com/js/clarity.js?v=20261121" defer data-tg-consent data-vite-ignore></script><script type="module" src="../../shared/analytics-consent.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+  <section class="public-reading" aria-labelledby="reading-title">
+    <details>
+      <summary id="reading-title">Reading guide to the original Hull–White paper</summary>
+      <h2>Valuing Credit Default Swaps I: No Counterparty Default Risk</h2>
+      <p>John Hull and Alan White, <em>The Journal of Derivatives</em> 8(1), 2000, pp. 29–40. Working paper FIN-00-021, Rotman School of Management, University of Toronto, April 2000. <a href="https://archive.nyu.edu/handle/2451/26688">NYU Faculty Digital Archive record</a> · <a href="https://archive.nyu.edu/bitstream/2451/26688/2/FIN-00-021.pdf">Direct PDF (working paper)</a> · <a href="/">Return to the paper library</a>.</p>
+      <p>The paper values a plain-vanilla credit default swap (CDS) in two steps. First, bond prices issued by the reference entity are used to estimate risk-neutral default probabilities at future times. Second, the present value of the buyer's premium payments and the present value of the expected payoff are calculated; the CDS spread is the annual premium that makes the two legs equal. The paper's central finding is that the vanilla spread is relatively insensitive to the assumed expected recovery rate, because the same assumption is used on both sides: a higher recovery lowers the payoff but raises the implied default probability, and the two effects largely cancel.</p>
+      <p>Page references below are to the working paper FIN-00-021, internally paginated 1–35; the physical PDF page is the same number (there is no cover page). The journal version is a condensed 12 pages, pp. 29–40, so journal page numbers do not map onto the working paper by a fixed offset.</p>
+      <p>Read the CDS mechanics and the worked example on pages 3–4: a five-year swap on $100 million notional at 90 basis points, with a default halfway through the fourth year. The zero-coupon illustration of extracting a default probability from bond prices is on page 5. The general bootstrap — equations (2)–(4) for defaults on bond maturity dates — is on pages 6–8, extended to defaults at any time on pages 8–9. Claim-amount assumptions, value additivity, and Tables 2–3 are on pages 9–11; the bounds on bond yields, equations (7)–(8), on pages 11–12.</p>
+      <p>The valuation itself, equation (9), and the Case A calculation giving a 1.944% five-year spread are on pages 13–14. The approximate no-arbitrage argument — the spread should be about the corporate par yield minus the Treasury par yield — and the correction in equation (12) are on pages 15–18, with Cases B, C and D testing a non-flat curve, non-par bonds and very high yields. The recovery-sensitivity result and Figure 1 are on page 19; the binary CDS, whose spread is heavily recovery-dependent, and Figure 2 are on page 20. The independence assumptions are discussed on pages 20–21. The application to real data — Ashland Inc. bonds on July 13, 2000, Tables 5–8 — is on pages 22–23, and the conclusions on page 24.</p>
+      <p>The interactive labs above are new educational reconstructions. The two-leg balance uses a constant hazard rate and a flat risk-free rate with quarterly premiums; the paper's own valuation allows a time-varying default density and semiannual premiums. The recovery panel uses the paper's zero-coupon bond example, not the full bond bootstrap. The Case A numbers shown in the Advanced sections are recomputed from the paper's Tables 2–3 by the exhibit's own code and agree with the paper to within a tenth of a basis point; see the evidence map in the analysis for the exact agreement. The Ashland application is described but not recomputed here. The original PDF is preserved privately and is not included in the public site artifact; redistribution rights have not been established.</p>
+    </details>
+  </section>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

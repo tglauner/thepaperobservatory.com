@@ -11,6 +11,7 @@ import sabrConfig from '../papers/sabr-smile-risk/vite.config.js';
 import hjmConfig from '../papers/hjm/vite.config.js';
 import blackScholesConfig from '../papers/black-scholes/vite.config.js';
 import hullWhiteConfig from '../papers/hull-white-2000-cds/vite.config.js';
+import harrisonPliskaConfig from '../papers/harrison-pliska-1981/vite.config.js';
 import { getPaper } from '../shared/catalog.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -24,6 +25,9 @@ const sites = [
   { slug: 'sabr-smile-risk', name: 'sabr-smile-risk-observatory', source: 'Managing_Smile_Risk.pdf', hash: '6b177fe35f1f5f403ea2ce49e476bd00c08253d1c01d5659664032353e3e686e', devPort: 5176, previewPort: 4176, config: sabrConfig, publicCopy: true },
   { slug: 'hjm', name: 'hjm-term-structure-observatory', source: 'Bond Pricing and the Term Structure of Interest Rates A New Methodology for Contingent Claims Valuation1992.pdf', hash: '164ba6d32b06f482b41bbe5829ca18344175bd004e9c8ad426ece659ab75b7ab', devPort: 5177, previewPort: 4177, config: hjmConfig, publicCopy: false },
   { slug: 'hull-white-2000-cds', name: 'hull-white-2000-cds-observatory', source: 'FIN-00-021.pdf', hash: '901536438eee69aaa9fe20153447b71274429fd8b612d53bf17ea3e5b16610ed', devPort: 5179, previewPort: 4179, config: hullWhiteConfig, publicCopy: false },
+  // Harrison & Pliska: no source PDF obtainable; hash recorded unavailable
+  // (Tim authorized Dec 12, 2026), never a placeholder.
+  { slug: 'harrison-pliska-1981', name: 'harrison-pliska-1981-observatory', source: null, hash: null, devPort: 5180, previewPort: 4180, config: harrisonPliskaConfig, publicCopy: false },
 ];
 const digest = relative => createHash('sha256').update(readFileSync(path.join(root, relative))).digest('hex');
 const actualPaperDirectories = () => readdirSync(path.join(root, 'papers'), { withFileTypes: true }).filter(entry => entry.isDirectory()).map(entry => entry.name);
@@ -69,9 +73,15 @@ test('root commands coordinate the collection and both workspaces', () => {
 
 for (const site of sites) {
   test(`${site.slug}: source provenance is preserved locally and declared in public metadata`, () => {
-    const original = `papers/${site.slug}/${site.source}`;
     const publicCopy = `papers/${site.slug}/public/paper.pdf`;
     assert.equal(getPaper(site.slug).sourceHash, site.hash);
+    if (site.source === null) {
+      // Recorded-unavailable source: no PDF anywhere, status says so.
+      assert.equal(getPaper(site.slug).sourceHashStatus, 'unavailable');
+      assert.equal(existsSync(path.join(root, publicCopy)), false);
+      return;
+    }
+    const original = `papers/${site.slug}/${site.source}`;
     if (existsSync(path.join(root, original))) {
       assert.equal(readFileSync(path.join(root, original)).subarray(0, 5).toString(), '%PDF-');
       assert.equal(digest(original), site.hash);

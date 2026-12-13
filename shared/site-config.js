@@ -22,6 +22,7 @@ const recommendedCourses = Object.freeze({
   "hjm": "rates",
   "black-scholes": "rates",
   "hull-white-2000-cds": "rates",
+  "harrison-pliska-1981": "rates",
 });
 
 export function recommendedCourseForPaper(slug, catalog = courses) {

@@ -20,7 +20,12 @@ test('catalog identifiers, namespaces and ports cannot collide', () => {
   for (const key of ['slug','sourceRef','devPort','previewPort']) assert.equal(new Set(papers.map(p => p[key])).size, papers.length, key);
   for (const paper of papers) {
     assert.match(paper.slug,/^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/);
-    assert.match(paper.sourceHash,/^[a-f0-9]{64}$/);
+    // A source hash is either a genuine 64-hex SHA-256 of an obtained source
+    // file, or explicitly recorded unavailable (Harrison & Pliska 1981: no
+    // free copy exists; Tim authorized proceeding Dec 12, 2026). A
+    // placeholder hash is never acceptable.
+    if (paper.sourceHash === null) assert.equal(paper.sourceHashStatus, 'unavailable', paper.slug);
+    else assert.match(paper.sourceHash,/^[a-f0-9]{64}$/);
     assert.ok(paper.sourceLabel && paper.canonicalSourceUrl);
     assert.ok(!['learn','channels','privacy','about','assets','next'].includes(paper.slug));
     assert.ok(paper.sourcePages > 0 && paper.labs > 0);

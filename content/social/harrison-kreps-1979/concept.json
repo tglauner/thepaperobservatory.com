@@ -1,0 +1,32 @@
+{
+ "carousel": [
+  "Cross the arbitrage boundary.",
+  "See the free-lunch portfolio.",
+  "Check every node of the tree."
+ ],
+ "hashtags": [
+  "NoArbitrage",
+  "Martingales",
+  "QuantFinance"
+ ],
+ "hook": "No arbitrage means a fair coin exists.",
+ "narration": "Harrison and Kreps proved the first fundamental theorem: a market has no arbitrage exactly when some equivalent probability measure makes discounted prices martingales. Cross the price boundary and that measure vanishes \u2014 a free lunch appears.",
+ "revision": 1,
+ "shots": [
+  {
+   "cue": "Cross the arbitrage boundary.",
+   "seconds": 7,
+   "view": "#top"
+  },
+  {
+   "cue": "See the free-lunch portfolio.",
+   "seconds": 7,
+   "view": "#top"
+  },
+  {
+   "cue": "Check every node of the tree.",
+   "seconds": 7,
+   "view": "#top"
+  }
+ ]
+}

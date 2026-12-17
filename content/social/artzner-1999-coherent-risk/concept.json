@@ -1,0 +1,32 @@
+{
+ "carousel": [
+  "Run the VaR counterexample.",
+  "Compare ES capital.",
+  "Check the four axioms live."
+ ],
+ "hashtags": [
+  "RiskMeasures",
+  "VaR",
+  "QuantFinance"
+ ],
+ "hook": "Diversify two bonds, and VaR charges more.",
+ "narration": "Artzner, Delbaen, Eber and Heath asked what a risk measure must satisfy. Value-at-Risk fails subadditivity: two bonds can need zero capital each and positive capital together. Expected shortfall is coherent \u2014 diversification never hurts.",
+ "revision": 1,
+ "shots": [
+  {
+   "cue": "Run the VaR counterexample.",
+   "seconds": 7,
+   "view": "#top"
+  },
+  {
+   "cue": "Compare ES capital.",
+   "seconds": 7,
+   "view": "#top"
+  },
+  {
+   "cue": "Check the four axioms live.",
+   "seconds": 7,
+   "view": "#top"
+  }
+ ]
+}

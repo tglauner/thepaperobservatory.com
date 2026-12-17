@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f6f3e9" />
+  <meta name="description" content="Explore Merton (1974): equity is a call on the firm, risky debt is risk-free debt minus a default put. Move leverage, volatility and maturity and watch distance to default and the humped credit-spread curve." />
+  <link rel="icon" href="/merton-1974-corporate-debt/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href="https://thepaperobservatory.com/merton-1974-corporate-debt/" />
+  <title>The Structural Credit Observatory — Equity Is a Call. Debt Is Short a Put.</title>
+  <script src="https://tglauner.com/js/clarity.js?v=20261121" defer data-tg-consent data-vite-ignore></script><script type="module" src="../../shared/analytics-consent.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+  <section class="public-reading" aria-labelledby="reading-title">
+    <details>
+      <summary id="reading-title">Reading guide to the original Merton paper</summary>
+      <h2>On the Pricing of Corporate Debt: The Risk Structure of Interest Rates</h2>
+      <p>Robert C. Merton, <em>The Journal of Finance</em> 29(2), 1974, pp. 449–470. <a href="https://doi.org/10.1111/j.1540-6261.1974.tb03058.x">DOI record</a> · <a href="/">Return to the paper library</a>.</p>
+      <p>The paper founds the structural approach to credit risk. A firm financed by equity and a single zero-coupon debt issue is modelled with firm (asset) value following a diffusion; at maturity shareholders receive max(V<sub>T</sub> − D, 0) and bondholders min(V<sub>T</sub>, D), so equity is a European call on the firm struck at the debt face and risky debt is risk-free debt minus a default put. Black–Scholes contingent-claims pricing then gives closed forms depending only on the quasi-debt ratio d = D·e<sup>−rT</sup>/V and σ²T, and the yield spread over the risk-free rate becomes a function of leverage, asset volatility and maturity — the risk structure of interest rates. Safe firms have upward-sloping spread curves, distressed firms downward-sloping ones, with a hump in between. The paper also treats coupon and callable debt; this exhibit implements the discount-debt core.</p>
+      <p>Source note: the journal article is paywalled and no freely obtainable genuine PDF could be secured for this exhibit, so no source PDF is preserved here and no source hash is recorded; the catalog should record the hash as unavailable rather than inventing one. Printed pages are 449–470 (22 pages). The citation, including DOI 10.1111/j.1540-6261.1974.tb03058.x (JSTOR stable 2978814), was verified against multiple bibliographic records.</p>
+      <p>The interactive labs above are a new educational reconstruction of the paper's discount-debt model with illustrative numbers (firm value $100). Unlike the Black–Scholes companion, which prices options on a traded stock, everything here is about the split of firm value between equity and debt, distance to default, and physical versus risk-neutral default probabilities. The model's known limits are stated on the page: default only at maturity (repaired by Black &amp; Cox's barrier in 1976), one zero-coupon issue, constant volatility and rates, no bankruptcy costs, and near-zero short-maturity spreads for safe firms.</p>
+    </details>
+  </section>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

@@ -12,6 +12,14 @@ import hjmConfig from '../papers/hjm/vite.config.js';
 import blackScholesConfig from '../papers/black-scholes/vite.config.js';
 import hullWhiteConfig from '../papers/hull-white-2000-cds/vite.config.js';
 import harrisonPliskaConfig from '../papers/harrison-pliska-1981/vite.config.js';
+import longstaffSchwartzConfig from '../papers/longstaff-schwartz-1995/vite.config.js';
+import markowitzConfig from '../papers/markowitz-1952/vite.config.js';
+import sharpeConfig from '../papers/sharpe-1964/vite.config.js';
+import harrisonKrepsConfig from '../papers/harrison-kreps-1979/vite.config.js';
+import crrConfig from '../papers/cox-ross-rubinstein-1979/vite.config.js';
+import vasicekConfig from '../papers/vasicek-1977/vite.config.js';
+import merton74Config from '../papers/merton-1974-corporate-debt/vite.config.js';
+import artznerConfig from '../papers/artzner-1999-coherent-risk/vite.config.js';
 import { getPaper } from '../shared/catalog.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -28,6 +36,14 @@ const sites = [
   // Harrison & Pliska: no source PDF obtainable; hash recorded unavailable
   // (Tim authorized Dec 12, 2026), never a placeholder.
   { slug: 'harrison-pliska-1981', name: 'harrison-pliska-1981-observatory', source: null, hash: null, devPort: 5180, previewPort: 4180, config: harrisonPliskaConfig, publicCopy: false },
+  { slug: 'longstaff-schwartz-1995', name: 'longstaff-schwartz-1995-observatory', source: 'longstaff-schwartz-1995.pdf', hash: '1303b72d33d71c5971ea93f9bdc6f2b8d82db1d84f7f5129983ff6078543cd81', devPort: 5181, previewPort: 4181, config: longstaffSchwartzConfig, publicCopy: false },
+  { slug: 'markowitz-1952', name: 'markowitz-1952-observatory', source: null, hash: '27d23c2700f5fd3d32341026bf7146c870d8926fe818c68ac653ff09af781e90', devPort: 5182, previewPort: 4182, config: markowitzConfig, publicCopy: false },
+  { slug: 'sharpe-1964', name: 'sharpe-1964-observatory', source: 'sharpe-1964.pdf', hash: '2ccd512e9566eeb9f3cae32ae91237fcfcc6f26fafb6d6289de9e19a20f09732', devPort: 5183, previewPort: 4183, config: sharpeConfig, publicCopy: false },
+  { slug: 'harrison-kreps-1979', name: 'harrison-kreps-1979-observatory', source: null, hash: null, devPort: 5184, previewPort: 4184, config: harrisonKrepsConfig, publicCopy: false },
+  { slug: 'cox-ross-rubinstein-1979', name: 'cox-ross-rubinstein-1979-observatory', source: 'cox-ross-rubinstein-1979.pdf', hash: '58f8d085611c62454bc5d6a2a7626d292b41d1dabbb5dff693ac502332e6cf43', devPort: 5185, previewPort: 4185, config: crrConfig, publicCopy: false },
+  { slug: 'vasicek-1977', name: 'vasicek-1977-observatory', source: 'vasicek-1977.pdf', hash: '9bf2c60dec308cb6ef020700865ed5779c3d010d2258035f27ab0c4aa3aa08c0', devPort: 5186, previewPort: 4186, config: vasicekConfig, publicCopy: false },
+  { slug: 'merton-1974-corporate-debt', name: 'merton-1974-corporate-debt-observatory', source: null, hash: null, devPort: 5187, previewPort: 4187, config: merton74Config, publicCopy: false },
+  { slug: 'artzner-1999-coherent-risk', name: 'artzner-1999-coherent-risk-observatory', source: 'artzner-1999-coherent-risk.pdf', hash: 'c401ba97ce2fe7e779ccf279942b310f9ecf32d30842f44f447de579b91b03a3', devPort: 5188, previewPort: 4188, config: artznerConfig, publicCopy: false },
 ];
 const digest = relative => createHash('sha256').update(readFileSync(path.join(root, relative))).digest('hex');
 const actualPaperDirectories = () => readdirSync(path.join(root, 'papers'), { withFileTypes: true }).filter(entry => entry.isDirectory()).map(entry => entry.name);
@@ -76,8 +92,9 @@ for (const site of sites) {
     const publicCopy = `papers/${site.slug}/public/paper.pdf`;
     assert.equal(getPaper(site.slug).sourceHash, site.hash);
     if (site.source === null) {
-      // Recorded-unavailable source: no PDF anywhere, status says so.
-      assert.equal(getPaper(site.slug).sourceHashStatus, 'unavailable');
+      // No local PDF: either hash recorded unavailable, or a genuine hash of
+      // a verified external copy that is not redistributed (Markowitz).
+      if (site.hash === null) assert.equal(getPaper(site.slug).sourceHashStatus, 'unavailable');
       assert.equal(existsSync(path.join(root, publicCopy)), false);
       return;
     }

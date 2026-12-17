@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f6f3e9" />
+  <meta name="description" content="Explore Artzner, Delbaen, Eber and Heath (1999): two bonds whose Value at Risk is zero alone but $100 combined, the four coherence axioms, and Expected Shortfall as the repair." />
+  <link rel="icon" href="/artzner-1999-coherent-risk/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href="https://thepaperobservatory.com/artzner-1999-coherent-risk/" />
+  <title>The Coherence Observatory — Diversify. Pay More Capital?</title>
+  <script src="https://tglauner.com/js/clarity.js?v=20261121" defer data-tg-consent data-vite-ignore></script><script type="module" src="../../shared/analytics-consent.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+  <section class="public-reading" aria-labelledby="reading-title">
+    <details>
+      <summary id="reading-title">Reading guide to the original Artzner–Delbaen–Eber–Heath paper</summary>
+      <h2>Coherent Measures of Risk</h2>
+      <p>Philippe Artzner, Freddy Delbaen, Jean-Marc Eber and David Heath, <em>Mathematical Finance</em> 9(3), 1999, pp. 203–228. <a href="https://doi.org/10.1111/1467-9965.00068">DOI record</a> · <a href="/">Return to the paper library</a>.</p>
+      <p>The paper studies market and non-market risks without assuming complete markets, and proposes four desirable properties for a risk measure — translation invariance, subadditivity, positive homogeneity and monotonicity — calling measures that satisfy them coherent. It examines SPAN, the SEC/NASD rules and quantile-based methods (Value at Risk) against the axioms, shows VaR can fail subadditivity so that diversification is penalised, proves that every coherent measure is a worst-case expected loss over a family of generalized scenarios, and suggests tail conditional expectation as a repair of quantile-based methods.</p>
+      <p>Source note: the citation was verified against the Crossref record for DOI 10.1111/1467-9965.00068 and the RePEc listing (Mathematical Finance 9(3), July 1999, pp. 203–228). A genuine author preprint dated 22 July 1998, hosted on Freddy Delbaen's ETH Zürich page, is preserved locally with this exhibit (24 physical pages, SHA-256 recorded in docs/paper-analysis.md); it is the preprint, not the journal version, and is excluded from public builds. Printed journal pages are 203–228 (26 pages).</p>
+      <p>The interactive labs above are a new educational reconstruction with two identical $100-loss bonds: at 4% default probability each bond's 95% VaR is $0, yet the combined book's is $100, while Expected Shortfall falls from $160 standalone to $103.20 combined. The paper's own examples use digital options and a diversified bond portfolio; the toy numbers here are labelled as a reconstruction, not the paper's.</p>
+    </details>
+  </section>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

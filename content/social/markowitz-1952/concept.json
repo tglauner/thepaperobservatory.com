@@ -1,0 +1,32 @@
+{
+ "carousel": [
+  "Move correlation; watch the frontier bend.",
+  "Find the tangency portfolio.",
+  "Add assets; variance falls to its floor."
+ ],
+ "hashtags": [
+  "Markowitz",
+  "PortfolioTheory",
+  "QuantFinance"
+ ],
+ "hook": "Diversification is geometry, not a slogan.",
+ "narration": "Markowitz showed portfolio risk is not the average of asset risks. Correlation bends the efficient frontier, so the best portfolio is a geometry problem: minimum variance for each return, with diversification collapsing idiosyncratic risk toward a systematic floor.",
+ "revision": 1,
+ "shots": [
+  {
+   "cue": "Move correlation; watch the frontier bend.",
+   "seconds": 7,
+   "view": "#top"
+  },
+  {
+   "cue": "Find the tangency portfolio.",
+   "seconds": 7,
+   "view": "#top"
+  },
+  {
+   "cue": "Add assets; variance falls to its floor.",
+   "seconds": 7,
+   "view": "#top"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "carousel": [
+  "Grow the binomial tree.",
+  "Watch convergence to Black-Scholes.",
+  "Toggle American early exercise."
+ ],
+ "hashtags": [
+  "BinomialTree",
+  "Options",
+  "QuantFinance"
+ ],
+ "hook": "Two moves per step price every option.",
+ "narration": "Cox, Ross and Rubinstein replaced continuous time with a binomial tree: replicate with shares and cash, read off the risk-neutral probability, and refine the steps until the tree converges to Black-Scholes. American exercise becomes a decision at every node.",
+ "revision": 1,
+ "shots": [
+  {
+   "cue": "Grow the binomial tree.",
+   "seconds": 7,
+   "view": "#top"
+  },
+  {
+   "cue": "Watch convergence to Black-Scholes.",
+   "seconds": 7,
+   "view": "#top"
+  },
+  {
+   "cue": "Toggle American early exercise.",
+   "seconds": 7,
+   "view": "#top"
+  }
+ ]
+}

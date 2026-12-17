@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f6f3e9" />
+  <meta name="description" content="Explore Vasicek (1977): a mean-reverting Ornstein-Uhlenbeck short rate prices every bond in closed affine form, and the yield curve can only rise, hump, or fall." />
+  <link rel="icon" href="/vasicek-1977/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href="https://thepaperobservatory.com/vasicek-1977/" />
+  <title>The Vasicek Observatory — One Rate. The Whole Curve.</title>
+  <script src="https://tglauner.com/js/clarity.js?v=20261121" defer data-tg-consent data-vite-ignore></script><script type="module" src="../../shared/analytics-consent.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+  <section class="public-reading" aria-labelledby="reading-title">
+    <details>
+      <summary id="reading-title">Reading guide to the original Vasicek paper</summary>
+      <h2>An equilibrium characterization of the term structure</h2>
+      <p>Oldrich Vasicek, <em>Journal of Financial Economics</em> 5(2), 1977, pp. 177–188. <a href="https://doi.org/10.1016/0304-405X(77)90016-2">DOI record</a> · <a href="/">Return to the paper library</a>.</p>
+      <p>The paper assumes the instantaneous spot rate follows a diffusion, that a discount bond's price depends only on the spot rate over its term, and that the market is efficient. An arbitrage argument then shows every bond's expected excess return is proportional to its volatility, with a common market price of risk, and yields a partial differential equation for bond prices. In the illustrative Ornstein–Uhlenbeck case — drift pulling the rate toward a long-term mean, constant volatility — the solution is explicit: bond prices are affine in the spot rate, yields start at the spot rate and approach a common long yield, and the curve is monotonically increasing, humped, or monotonically decreasing depending on where the spot rate sits.</p>
+      <p>Source note: a genuine copy of the journal article (12 pages, printed pp. 177–188) is preserved locally with this exhibit for verification, with its SHA-256 recorded in the exhibit documentation; it is not redistributed in the public build. The citation was verified against the DOI record and RePEc.</p>
+      <p>The interactive labs above are a new educational reconstruction with illustrative parameters, not a calibration to market data. Vasicek's notation α, γ, ρ, q appears here as κ, θ, σ, λ.</p>
+    </details>
+  </section>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

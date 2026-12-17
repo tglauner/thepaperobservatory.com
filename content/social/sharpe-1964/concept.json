@@ -1,0 +1,32 @@
+{
+ "carousel": [
+  "Slide beta along the security market line.",
+  "Split variance into systematic and idiosyncratic.",
+  "Read alpha as pricing error."
+ ],
+ "hashtags": [
+  "CAPM",
+  "Sharpe",
+  "QuantFinance"
+ ],
+ "hook": "Only beta gets paid.",
+ "narration": "Sharpe turned Markowitz into equilibrium: in the CAPM every investor holds the market portfolio, idiosyncratic risk earns nothing, and expected return is linear in beta alone. Alpha is the distance from that line.",
+ "revision": 1,
+ "shots": [
+  {
+   "cue": "Slide beta along the security market line.",
+   "seconds": 7,
+   "view": "#top"
+  },
+  {
+   "cue": "Split variance into systematic and idiosyncratic.",
+   "seconds": 7,
+   "view": "#top"
+  },
+  {
+   "cue": "Read alpha as pricing error.",
+   "seconds": 7,
+   "view": "#top"
+  }
+ ]
+}

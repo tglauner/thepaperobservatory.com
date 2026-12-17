@@ -1,0 +1,15 @@
+{
+  "name": "markowitz-1952-observatory",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Efficient frontier, tangency portfolio and diversification from Markowitz (1952).",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5182 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4182 --strictPort",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": { "react": "19.3.1", "react-dom": "19.3.1" }
+}

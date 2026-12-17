@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7f4ec" />
+  <meta name="description" content="Explore Markowitz (1952): the efficient frontier from three assets, the tangency portfolio, and why diversification collapses as correlation approaches one." />
+  <link rel="icon" href="/markowitz-1952/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href="https://thepaperobservatory.com/markowitz-1952/" />
+  <title>The Portfolio Observatory — Diversify. Don't Just Pick Winners.</title>
+  <script src="https://tglauner.com/js/clarity.js?v=20261121" defer data-tg-consent data-vite-ignore></script><script type="module" src="../../shared/analytics-consent.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+  <section class="public-reading" aria-labelledby="reading-title">
+    <details>
+      <summary id="reading-title">Reading guide to the original Markowitz paper</summary>
+      <h2>Portfolio Selection</h2>
+      <p>Harry Markowitz, <em>The Journal of Finance</em> 7(1), March 1952, pp. 77–91. <a href="https://doi.org/10.1111/j.1540-6261.1952.tb01525.x">DOI record</a> · <a href="https://traders.berkeley.edu/papers/Markowitz.pdf">Free source PDF</a> · <a href="/">Return to the paper library</a>.</p>
+      <p>The paper divides portfolio selection into forming beliefs about securities and choosing a portfolio given those beliefs, and addresses the second stage. It first rejects the rule of maximising discounted expected return: that rule always puts everything in a single security, so it can never imply the superiority of diversification, which is both observed and sensible. In its place Markowitz proposes the expected returns–variance of returns (E–V) rule — expected return a desirable thing, variance an undesirable thing. With weights X<sub>i</sub> ≥ 0 summing to one, portfolio expected return is the weighted average of security expected returns and portfolio variance is the double sum of weights times covariances, so what matters is not each security's risk alone but how securities move together. Efficient portfolios — minimum variance for their expected return — are traced geometrically for the three- and four-security cases, and the paper closes by weighing the E–V rule's plausibility, including skewness, and its use in theory and practice.</p>
+      <p>Source note: a genuine free copy was obtained — the JSTOR scan of the journal article hosted by UC Berkeley (16 physical pages: JSTOR cover plus printed pp. 77–91). Its SHA-256 is recorded in this exhibit's documentation; the PDF itself is not redistributed here, since JSTOR's terms allow personal, non-commercial use only. The citation was verified against the Wiley DOI record.</p>
+      <p>The interactive labs above are a new educational reconstruction with three illustrative assets (expected returns 6%, 10%, 14%) whose volatilities and correlations you control; the paper calibrates no numbers. The efficient frontier is computed exactly as the quadratic program the paper's geometry describes. The tangency portfolio and capital allocation line in Experiment 02 are Tobin's (1958) later extension, labelled as such — Markowitz (1952) has no risk-free asset.</p>
+    </details>
+  </section>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

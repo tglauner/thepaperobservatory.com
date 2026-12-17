@@ -1,0 +1,32 @@
+{
+ "carousel": [
+  "Split firm value into equity and debt.",
+  "Bend the spread curve.",
+  "Measure distance to default."
+ ],
+ "hashtags": [
+  "CreditRisk",
+  "Merton",
+  "QuantFinance"
+ ],
+ "hook": "Equity is a call. Debt is short a put.",
+ "narration": "Merton priced corporate debt as a contingent claim on firm value: shareholders hold a call, bondholders are short a default put. Leverage and volatility then determine the credit spread \u2014 and its whole term structure.",
+ "revision": 1,
+ "shots": [
+  {
+   "cue": "Split firm value into equity and debt.",
+   "seconds": 7,
+   "view": "#top"
+  },
+  {
+   "cue": "Bend the spread curve.",
+   "seconds": 7,
+   "view": "#top"
+  },
+  {
+   "cue": "Measure distance to default.",
+   "seconds": 7,
+   "view": "#top"
+  }
+ ]
+}

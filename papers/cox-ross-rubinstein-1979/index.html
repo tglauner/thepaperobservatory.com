@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f6f3e9" />
+  <meta name="description" content="Explore Cox, Ross and Rubinstein (1979): price options on a binomial tree, watch it converge to Black-Scholes, and toggle American early exercise." />
+  <link rel="icon" href="/cox-ross-rubinstein-1979/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href="https://thepaperobservatory.com/cox-ross-rubinstein-1979/" />
+  <title>The Binomial Observatory — Two Moves. Every Price.</title>
+  <script src="https://tglauner.com/js/clarity.js?v=20261121" defer data-tg-consent data-vite-ignore></script><script type="module" src="../../shared/analytics-consent.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+  <section class="public-reading" aria-labelledby="reading-title">
+    <details>
+      <summary id="reading-title">Reading guide to the original Cox–Ross–Rubinstein paper</summary>
+      <h2>Option pricing: A simplified approach</h2>
+      <p>John C. Cox, Stephen A. Ross and Mark Rubinstein, <em>Journal of Financial Economics</em> 7(3), 1979, pp. 229–263. <a href="https://doi.org/10.1016/0304-405X(79)90015-1">DOI record</a> · <a href="/">Return to the paper library</a>.</p>
+      <p>The paper presents a simple discrete-time model for valuing options: in each period the stock moves up or down by fixed factors, and a replicating portfolio of shares and borrowing prices the option by elementary algebra — no stochastic calculus. The real-world probability of an up move never enters; instead a risk-neutral weight p = (e<sup>rΔt</sup> − d)/(u − d) appears. Chaining many periods with u = e<sup>σ√Δt</sup> and d = 1/u, the binomial price converges to the Black–Scholes formula, while the tree itself also handles American early exercise by comparing intrinsic value with continuation value at every node.</p>
+      <p>Source note: a genuine copy of the journal article (35 pages, printed pp. 229–263) is preserved locally with this exhibit; its SHA-256 is recorded in <code>docs/generation.json</code>. The PDF is excluded from the public build — availability is not a redistribution licence — and the page links to the DOI instead.</p>
+      <p>The interactive labs above are a new educational reconstruction of the paper's model: a recombining tree with backward induction, a steps slider showing convergence to Black–Scholes, the first-step delta hedge verified state by state, and an American/European toggle exposing the early-exercise premium. Foundation text keeps to arithmetic; Advanced text adds the replication derivation, a CLT convergence proof sketch, and completeness of the finite market.</p>
+    </details>
+  </section>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

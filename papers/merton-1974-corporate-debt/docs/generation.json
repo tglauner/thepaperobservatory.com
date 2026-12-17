@@ -1,0 +1,48 @@
+{
+  "artifacts": {
+    "collection_build": null,
+    "paper_build": "papers/merton-1974-corporate-debt/dist/",
+    "paths_relative_to": "repository root",
+    "preview": "http://127.0.0.1:4187/merton-1974-corporate-debt/",
+    "screenshots": null
+  },
+  "error": null,
+  "generation": {
+    "base_commit": "4f72f94",
+    "execution": "local build by a Muse subagent in repo-wave1, branch muse/wave1-2026-12-16; shared files not edited",
+    "implementation_runtime": "Muse subagent; exact host model/reasoning identifier not exposed",
+    "initial_design_agent_configuration": {
+      "model": "unattested",
+      "note": "The requested initial-design preference (gpt-6.1-sol / ultra) could not be verified in this run; no model is claimed.",
+      "reasoning": "unattested",
+      "runtime_independently_attested": false
+    }
+  },
+  "job_id": "merton-1974-corporate-debt-20261216",
+  "limits": [
+    "Source PDF unavailable; sourceHash recorded as null/unavailable, never a placeholder",
+    "Discount-debt core only; coupon/callable sections of the paper not implemented",
+    "No claim-to-page evidence map without the PDF",
+    "Page requires shared catalog/site-config registration (parent task) to render PaperContinuation"
+  ],
+  "paper": {
+    "doi": "10.1111/j.1540-6261.1974.tb03058.x",
+    "physical_pages": null,
+    "printed_pages": "449-470",
+    "publication": "The Journal of Finance 29(2), 449-470 (1974)",
+    "redistribution": "no source copy obtained",
+    "slug": "merton-1974-corporate-debt",
+    "source_sha256": null,
+    "source_sha256_status": "unavailable",
+    "source_url": "https://doi.org/10.1111/j.1540-6261.1974.tb03058.x"
+  },
+  "status": "built",
+  "type": "paper-companion",
+  "validation": {
+    "native": {
+      "command": "npm run test --workspace papers/merton-1974-corporate-debt && npm run build --workspace papers/merton-1974-corporate-debt",
+      "failed": 0,
+      "passed": 13
+    }
+  }
+}

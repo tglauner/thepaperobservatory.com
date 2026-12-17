@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f6f3e9" />
+  <meta name="description" content="Explore Longstaff and Schwartz (1995): risky fixed and floating rate debt when firm value and interest rates move together. Correlation moves the credit spread and the duration." />
+  <link rel="icon" href="/longstaff-schwartz-1995/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href="https://thepaperobservatory.com/longstaff-schwartz-1995/" />
+  <title>The Risky Debt Observatory — Default Risk. Rate Risk. Together.</title>
+  <script src="https://tglauner.com/js/clarity.js?v=20261121" defer data-tg-consent data-vite-ignore></script><script type="module" src="../../shared/analytics-consent.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+  <section class="public-reading" aria-labelledby="reading-title">
+    <details>
+      <summary id="reading-title">Reading guide to the original Longstaff–Schwartz paper</summary>
+      <h2>A Simple Approach to Valuing Risky Fixed and Floating Rate Debt</h2>
+      <p>Francis A. Longstaff and Eduardo S. Schwartz, <em>The Journal of Finance</em> 50(3), July 1995, pp. 789–819. <a href="https://doi.org/10.1111/j.1540-6261.1995.tb04037.x">DOI record</a> · <a href="/">Return to the paper library</a>.</p>
+      <p>The paper extends the Black and Cox (1976) barrier model of risky debt in two ways: the short interest rate is stochastic (Vasicek-style, correlated with firm value), and recovery in default may deviate from strict absolute priority, captured by a writedown parameter. From those two state variables — firm value and the short rate — it derives closed-form prices for fixed-rate and floating-rate risky debt of any maturity and priority.</p>
+      <p>Three implications carry the exhibit. First, the credit spread falls as the rate level rises, because a higher rate raises the risk-neutral drift of firm value away from the default barrier. Second, the spread widens as the correlation between asset returns and rate changes rises — about 27 basis points at eight years as correlation goes from −0.5 to +0.5 in the paper's example. Third, risky-bond duration is shorter than risk-free duration, depends on that correlation, and can turn negative for debt very close to the barrier. Using Moody's corporate bond yield data, the authors find spreads negatively related to interest rates and durations consistent with the correlation mechanism.</p>
+      <p>Source note: a free copy of the journal article (JSTOR scan, 32 physical pages including the cover sheet; printed pages 789–819) was obtained and its SHA-256 recorded in the catalog. The PDF itself is not redistributed on this site; the DOI link above is the canonical source.</p>
+      <p>The interactive labs above are a labelled educational reconstruction: a first-passage survival probability with a mean-reverting rate and a correlation-adjusted firm-value variance. They preserve the paper's mechanisms and comparative statics — spread hump, priority, fixed versus floating, correlation and duration — but they are not the paper's closed-form expressions and should not be used to price real bonds.</p>
+    </details>
+  </section>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

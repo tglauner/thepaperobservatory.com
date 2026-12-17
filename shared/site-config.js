@@ -23,6 +23,14 @@ const recommendedCourses = Object.freeze({
   "black-scholes": "rates",
   "hull-white-2000-cds": "rates",
   "harrison-pliska-1981": "rates",
+  "longstaff-schwartz-1995": "rates",
+  "markowitz-1952": "frtb",
+  "sharpe-1964": "frtb",
+  "harrison-kreps-1979": "rates",
+  "cox-ross-rubinstein-1979": "rates",
+  "vasicek-1977": "rates",
+  "merton-1974-corporate-debt": "rates",
+  "artzner-1999-coherent-risk": "frtb",
 });
 
 export function recommendedCourseForPaper(slug, catalog = courses) {

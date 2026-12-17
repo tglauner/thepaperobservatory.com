@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f6f3e9" />
+  <meta name="description" content="Explore Sharpe (1964), the CAPM: only beta is priced. Move beta and the market premium along the security market line, split systematic from idiosyncratic variance, and read alpha as a pricing error." />
+  <link rel="icon" href="/sharpe-1964/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href="https://thepaperobservatory.com/sharpe-1964/" />
+  <title>The CAPM Observatory — Only Beta Gets Paid.</title>
+  <script src="https://tglauner.com/js/clarity.js?v=20261121" defer data-tg-consent data-vite-ignore></script><script type="module" src="../../shared/analytics-consent.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+  <section class="public-reading" aria-labelledby="reading-title">
+    <details>
+      <summary id="reading-title">Reading guide to the original Sharpe paper</summary>
+      <h2>Capital Asset Prices: A Theory of Market Equilibrium under Conditions of Risk</h2>
+      <p>William F. Sharpe, <em>The Journal of Finance</em> 19(3), September 1964, pp. 425–442. <a href="https://doi.org/10.1111/j.1540-6261.1964.tb02865.x">DOI record</a> · <a href="/">Return to the paper library</a>.</p>
+      <p>Sharpe extends Markowitz portfolio selection to market equilibrium. With a risk-free asset, every investor holds the same tangency portfolio of risky assets plus borrowing or lending, so in equilibrium that portfolio is the market portfolio and efficient portfolios lie on the capital market line: the market offers two prices, the price of time (the pure interest rate) and the price of risk. For individual assets he splits risk into a systematic component, the asset's responsiveness to the market, and an unsystematic remainder that diversification removes. Prices adjust until expected return is linear in responsiveness — in modern notation E[R<sub>i</sub>] = R<sub>f</sub> + β<sub>i</sub>(E[R<sub>m</sub>] − R<sub>f</sub>) with β<sub>i</sub> = Cov(R<sub>i</sub>, R<sub>m</sub>)/Var(R<sub>m</sub>), the capital asset pricing model.</p>
+      <p>Source note: a genuine copy of the journal article (JSTOR stable 2977928, via a University of Washington course archive) was obtained and preserved locally with this exhibit: 19 physical pages (JSTOR cover sheet plus printed pp. 425–442), SHA-256 recorded in <code>docs/generation.json</code>. The PDF is excluded from the public build; the DOI link above is the public source.</p>
+      <p>The interactive labs above are a new educational reconstruction: the security market line, the systematic/idiosyncratic variance decomposition, and alpha as a pricing error, with illustrative assets labelled as such. The Advanced path derives the line from Markowitz tangency and states the assumptions and Roll's (1977) critique of testing against a proxy market portfolio.</p>
+    </details>
+  </section>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

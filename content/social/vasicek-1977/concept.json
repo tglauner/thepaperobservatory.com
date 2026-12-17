@@ -1,0 +1,32 @@
+{
+ "carousel": [
+  "Simulate mean-reverting rate paths.",
+  "Flip the curve shape with presets.",
+  "Read affine A and B."
+ ],
+ "hashtags": [
+  "Vasicek",
+  "InterestRates",
+  "QuantFinance"
+ ],
+ "hook": "One mean-reverting rate, the whole curve.",
+ "narration": "Vasicek let the short rate follow an Ornstein-Uhlenbeck process and solved bond prices in closed affine form. One rate, three curve shapes: upward, humped or inverted, with a long yield the curve can never cross.",
+ "revision": 1,
+ "shots": [
+  {
+   "cue": "Simulate mean-reverting rate paths.",
+   "seconds": 7,
+   "view": "#top"
+  },
+  {
+   "cue": "Flip the curve shape with presets.",
+   "seconds": 7,
+   "view": "#top"
+  },
+  {
+   "cue": "Read affine A and B.",
+   "seconds": 7,
+   "view": "#top"
+  }
+ ]
+}
